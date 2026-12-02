@@ -1,0 +1,86 @@
+:root {
+  /* Core Tactile Paper & Ink Palette */
+  --paper: #f7f0e1;
+  --paper-dark: #ebddc4;
+  --paper-elevated: #fbf7ee;
+  --pink: #e3b1b8;
+  --pink-soft: #f3dadd;
+  --sage: #a9bba0;
+  --sage-soft: #dfe8da;
+  --mustard: #ddb35c;
+  --mustard-soft: #f6e7c3;
+  --ink: #4a3a33;
+  --ink-soft: #7a675d;
+  --ink-muted: #5f4e45;
+
+  /* Shadows & Borders */
+  --shadow: 3px 3px 0 rgba(74, 58, 51, 0.2);
+  --shadow-lg: 5px 5px 0 rgba(74, 58, 51, 0.18);
+  --shadow-sm: 2px 2px 0 rgba(74, 58, 51, 0.16);
+  --border-ink: 2px solid var(--ink);
+  --radius-window: 12px;
+
+  /* Typography */
+  --font-display: 'Caveat Brush', 'Gaegu', cursive;
+  --font-hand: 'Caveat', 'Gaegu', cursive;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-os: 'VT323', ui-monospace, SFMono-Regular, monospace;
+  --font-stamp: 'Special Elite', ui-monospace, monospace;
+
+  /* Wallpaper Gradients */
+  --wall-blush-start: #f3dadd;
+  --wall-blush-mid: #f7f0e1;
+  --wall-blush-end: #ebddc4;
+
+  --wall-sage-start: #dfe8da;
+  --wall-sage-mid: #f7f0e1;
+  --wall-sage-end: #f0e6d2;
+
+  --wall-warm-start: #f6e7c3;
+  --wall-warm-mid: #f7f0e1;
+  --wall-warm-end: #f3dadd;
+
+  /* Fixed Z-Index Scale */
+  --z-wallpaper: 0;
+  --z-doodles: 5;
+  --z-desktop-icons: 10;
+  --z-pinned-note: 15;
+  --z-window-base: 20;
+  --z-taskbar: 800;
+  --z-start-menu: 850;
+  --z-toast: 900;
+  --z-modal: 950;
+  --z-overlay: 1000;
+}
+
+/* Evening "Desk Lamp" warm dim theme — cozy parchment candlelight, never harsh black */
+[data-theme='lamp'] {
+  --paper: #2b221e;
+  --paper-dark: #211a17;
+  --paper-elevated: #342924;
+  --pink: #c98f98;
+  --pink-soft: #432f31;
+  --sage: #859a7d;
+  --sage-soft: #2a3428;
+  --mustard: #cfa24e;
+  --mustard-soft: #423522;
+  --ink: #f3e8d8;
+  --ink-soft: #ccbca8;
+  --ink-muted: #d6c8b7;
+
+  --shadow: 3px 3px 0 rgba(12, 8, 6, 0.45);
+  --shadow-lg: 5px 5px 0 rgba(12, 8, 6, 0.48);
+  --shadow-sm: 2px 2px 0 rgba(12, 8, 6, 0.4);
+
+  --wall-blush-start: #372828;
+  --wall-blush-mid: #28201c;
+  --wall-blush-end: #201916;
+
+  --wall-sage-start: #262f26;
+  --wall-sage-mid: #27201c;
+  --wall-sage-end: #1f1916;
+
+  --wall-warm-start: #392e20;
+  --wall-warm-mid: #28201c;
+  --wall-warm-end: #342627;
+}
